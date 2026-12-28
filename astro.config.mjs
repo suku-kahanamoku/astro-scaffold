@@ -16,7 +16,7 @@ export default defineConfig({
   site,
   output: "server",
   adapter: node({ mode: "standalone" }),
-  server: { port: 4321 },
+  server: { host: "127.0.0.1", port: 4321 },
   trailingSlash: "always",
   i18n: {
     defaultLocale: "cs",
@@ -55,5 +55,9 @@ export default defineConfig({
         ),
     }),
   ],
-  vite: { plugins: [tailwindcss()] },
+  vite: {
+    server: { strictPort: true },
+    preview: { strictPort: true },
+    plugins: [tailwindcss()],
+  },
 });

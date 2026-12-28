@@ -7,7 +7,7 @@
     "node": ">=22.12.0"
   },
   "scripts": {
-    "dev": "astro dev --host 127.0.0.1",
+    "dev": "astro dev",
     "check": "tsx scripts/check-locales.ts && astro check",
     "build": "npm run check && astro build",
     "start": "node --env-file-if-exists=.env dist/server/entry.mjs",
