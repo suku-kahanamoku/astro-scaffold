@@ -27,3 +27,9 @@ The project code graph is at `graphify-out/graph.json`. It is a navigation aid; 
 - If code may have changed since the graph was built, run `graphify update .` before relying on graph results. After every completed code change, including additions, deletions, and renames, run `graphify update .` before another graph query or the final response. Do not leave changed code with a stale graph.
 - Generated files in `graphify-out/` may change after updates; this is expected. If `graphify-out/wiki/index.md` exists, use it for broad navigation. Read `graphify-out/GRAPH_REPORT.md` for broad architecture review or when targeted queries are insufficient.
 - If the task concerns a wrong or stale graph, diagnose the graph against source files. If the user explicitly asks not to use Graphify, follow that request.
+
+## Používání nástrojů
+
+- Pokud chybí `graphify-out/graph.json`, před prvním dotazem spusť v kořeni repozitáře `graphify extract . --code-only` a poté `graphify cluster-only .`.
+- Pokud Graphify není dostupné, upozorni na to a pokračuj cíleným hledáním ve zdrojových souborech.
+- Superpowers používej pouze při brainstormingu. Při něm použij `superpowers:brainstorming`.
